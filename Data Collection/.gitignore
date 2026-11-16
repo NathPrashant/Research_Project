@@ -15,9 +15,7 @@ env/
 BBQ/*
 
 # Results (generated artifacts; keep structure via .gitkeep if desired)
-results/*.jsonl
-results/*.csv
-results/*.log
+
 
 # OS/editor
 .DS_Store
